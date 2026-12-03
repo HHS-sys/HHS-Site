@@ -1,5 +1,17 @@
 # Curated Media Selection
 
+## Railings service page — December 2026
+
+The railing page uses five real project photographs supplied by the owners. Exterior photographs are cropped below the house-number area; web copies are compressed and stripped of metadata. No construction elements are generated, removed or retouched. The uploaded originals remain the source references.
+
+- `railing-porch-before.jpg` — `IMG_6732.jpeg`, older cream porch railings before replacement.
+- `railing-porch-after.jpg` — `IMG_0976.jpeg`, brown porch railings and square columns after installation.
+- `railing-interior-before.jpg` — `IMG_1590.jpeg`, interior staircase with an open outer side.
+- `railing-interior-installed.jpg` — `IMG_1781.jpeg`, black stair railing installed during a larger renovation. Do not describe the entire renovation as finished.
+- `railing-landing-detail.jpg` — `IMG_1787.jpeg`, stair and landing railing detail while flooring work remains in progress.
+
+Do not identify a photographed railing as aluminum, steel or vinyl without confirmation. The four material choices on the page come from the owner's confirmed services, not a visual material identification. The separate front-entry photos and the porch installation video show incomplete installation and are not presented as completed projects.
+
 The actual optimized image files are provided separately in `Hekman_10x_Curated_Media.zip` for the Codex task. Do not substitute random photographs from the repository without checking the project continuity.
 
 ## Medway flooring and storage transformation

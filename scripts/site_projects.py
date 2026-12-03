@@ -111,9 +111,9 @@ PROJECT_DETAILS: dict[str, dict] = {
     },
     "/projects/multi-unit-deck-renewal/": {
         "name": "Multi-Unit Deck Renewal",
-        "description": "A multi-unit deck project in Medway, London documented from weathered existing structures through framing and guard work to the completed exterior.",
+        "description": "A multi-unit deck project in Medway, London, documented from weathered existing structures through framing and guard work to the completed exterior.",
         "image": "project-104.jpg",
-        "image_alt": "Completed elevated wood deck behind a Medway condo property",
+        "image_alt": "Completed elevated wood deck behind a multi-unit property",
         "neighbourhood": "London area, Ontario",
         "status": "Completed",
         "services": ["Deck renewal", "Framing and support work", "Guards, railings and exterior carpentry"],

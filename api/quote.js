@@ -9,6 +9,7 @@ const ALLOWED_SERVICES = new Set([
   "Basement Renovations",
   "Handyman Work & Home Repairs",
   "Decks & Exterior Work",
+  "Interior & Exterior Railings",
   "Restoration & Damage Repairs",
   "Commercial Maintenance & Repairs",
   "Structural & Layout Changes",
