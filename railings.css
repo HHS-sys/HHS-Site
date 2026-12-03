@@ -1,0 +1,53 @@
+/* Railing service page only; shared site styles are unchanged. */
+.railings-page .railing-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: -16px 0 32px;
+  color: var(--muted-dark);
+  font-size: 0.9rem;
+}
+.railings-page .railing-breadcrumbs a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+.railings-page .service-intro h2 { font-size: clamp(2.4rem, 4.1vw, 3.8rem); line-height: 1.08; }
+.railings-page .railing-material-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px; }
+.railings-page .railing-material { padding: 24px 0 0; border-top: 2px solid var(--brand-blue); }
+.railings-page .railing-material h3 { margin: 0 0 12px; font-family: var(--display); font-size: 2rem; font-weight: 500; line-height: 1.15; }
+.railings-page .railing-material p { margin: 0; color: #d0d8e1; font-size: 1rem; }
+.railings-page .railing-project + .railing-project { margin-top: 64px; padding-top: 48px; border-top: 1px solid var(--line-dark); }
+.railings-page .railing-project-heading { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 38px; align-items: start; margin-bottom: 24px; }
+.railings-page .railing-project-heading h3 { margin: 0; font-family: var(--display); font-size: clamp(1.9rem, 3vw, 2.6rem); font-weight: 400; line-height: 1.14; letter-spacing: -0.025em; }
+.railings-page .railing-project-heading p { margin: 0; color: var(--muted-dark); }
+.railings-page .railing-photo-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.railings-page .railing-photo-pair figure { min-width: 0; margin: 0; }
+.railings-page .railing-photo-pair img { display: block; width: 100%; height: auto; border-radius: 16px; background: var(--deep); }
+.railings-page .railing-photo-pair figcaption { min-height: 44px; padding: 12px 2px 0; color: var(--ink); font-size: 0.95rem; font-weight: 700; line-height: 1.4; }
+.railings-page .railing-stair-pair { max-width: 1000px; margin-inline: auto; }
+.railings-page .railing-safety-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 64px; align-items: start; }
+.railings-page .railing-safety-grid .editorial-copy { min-width: 0; }
+.railings-page .railing-safety-grid .editorial-copy > p:not(.eyebrow) { color: #d0d8e1; }
+.railings-page .railing-safety-list { padding: 0; margin: 28px 0 0; list-style: none; border-top: 1px solid var(--line-light); }
+.railings-page .railing-safety-list li { padding: 17px 0; border-bottom: 1px solid var(--line-light); }
+.railings-page .railing-safety-list strong, .railings-page .railing-safety-list span { display: block; }
+.railings-page .railing-safety-list span { margin-top: 5px; color: #d0d8e1; font-size: 1rem; }
+.railings-page .railing-source-link a { display: inline-flex; min-height: 44px; align-items: center; color: var(--cream); font-size: 0.9rem; text-underline-offset: 4px; }
+.railings-page .railing-detail { margin: 0; min-width: 0; }
+.railings-page .railing-detail img { width: 100%; height: auto; border-radius: 18px; }
+.railings-page .railing-detail figcaption { padding: 16px 2px 0; font-size: 0.95rem; line-height: 1.5; }
+.railings-page .railing-detail figcaption strong, .railings-page .railing-detail figcaption span { display: block; }
+.railings-page .railing-detail figcaption span { margin-top: 5px; color: #d0d8e1; }
+@media (max-width: 1000px) {
+  .railings-page .railing-material-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+  .railings-page .railing-safety-grid { gap: 32px; }
+}
+@media (max-width: 760px) {
+  .railings-page .railing-project-heading, .railings-page .railing-safety-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .railings-page .railing-detail { max-width: 480px; margin-inline: auto; }
+  .railings-page .railing-photo-pair { gap: 14px; }
+}
+@media (max-width: 520px) {
+  .railings-page .railing-material-grid, .railings-page .railing-photo-pair { grid-template-columns: minmax(0, 1fr); }
+  .railings-page .railing-photo-pair { gap: 24px; }
+  .railings-page .railing-project + .railing-project { margin-top: 44px; padding-top: 36px; }
+  .railings-page .railing-breadcrumbs { margin-top: -10px; gap: 10px; }
+}

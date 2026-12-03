@@ -1,4 +1,6 @@
 const assert = require("node:assert/strict");
+const { readFileSync } = require("node:fs");
+const { join } = require("node:path");
 const quoteHandler = require("../api/quote.js");
 
 const VALID_ID = "f47ac10b-58cc-4372-a567-0e02b2c3d479";
@@ -80,6 +82,19 @@ async function main() {
   };
 
   try {
+    const contactHtml = readFileSync(join(__dirname, "../contact/index.html"), "utf8");
+    const serviceSelect = contactHtml.match(/<select\b[^>]*name="service"[^>]*>([\s\S]*?)<\/select>/);
+    assert.ok(serviceSelect, "The rendered quote form must include its service selector");
+    const renderedServices = [...serviceSelect[1].matchAll(/<option\b[^>]*value="([^"]*)"/g)]
+      .map((match) => match[1].replaceAll("&amp;", "&"));
+    assert.ok(renderedServices.includes("Interior & Exterior Railings"));
+    for (const service of renderedServices) {
+      assert.doesNotThrow(
+        () => quoteHandler._private.validate(request({ body: { service } }).body),
+        `The quote API must accept the rendered service option: ${service || "Choose one"}`,
+      );
+    }
+
     const sent = await run(request());
     assert.equal(sent.statusCode, 200);
     assert.deepEqual(sent.payload, { ok: true });
