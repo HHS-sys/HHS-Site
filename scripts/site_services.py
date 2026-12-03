@@ -216,7 +216,7 @@ SERVICES: dict[str, dict] = {
         "bullets": ["Deck construction and replacement", "Deck repairs", "Stairs, railings and guards", "Privacy fences and gates", "Post-hole digging and auger work", "Posts, trim and focused repairs"],
         "gallery": [
             ("project-103.jpg", "Completed elevated deck behind a brick home", "Completed deck"),
-            ("project-104.jpg", "Completed row of renewed rear decks at an anonymous multi-unit property", "Completed multi-unit deck row"),
+            ("project-104.jpg", "Completed row of renewed rear decks at a Medway condo property", "Completed multi-unit deck row"),
             ("multi-unit-decks-before.jpg", "Weathered connected rear decks before renewal work", "Before deck renewal"),
             ("project-101.jpg", "Rear deck opened during construction work", "Deck work in progress"),
             ("fence-after-1.jpg", "Completed long-run wood privacy fence", "Privacy fence"),
@@ -236,7 +236,7 @@ SERVICES: dict[str, dict] = {
         "title": "Water Damage & Restoration Repairs London ON | Hekman",
         "description": "Restorative construction and water-damage repairs in London, Ontario, including damaged drywall, ceilings, flooring, trim, insulation and finish work.",
         "hero": "salon-restored-wall.jpg",
-        "hero_alt": "Completed wall and ceiling restoration in an anonymous London salon",
+        "hero_alt": "Completed wall and ceiling restoration in a London salon",
         "position": "50% 45%",
         "lead": "When damage interrupts a home or business, rebuild the affected space with one clear plan—from opening the problem area to restoring the final finish.",
         "intro": "Restoration work rarely begins as a planned renovation. It may start with a leak, a damaged ceiling, an opened wall or a repair that left the room unfinished. Once the source and any immediate safety concerns have been addressed, Hekman Home Services can coordinate the construction work that puts the affected space back together.",
@@ -247,9 +247,9 @@ SERVICES: dict[str, dict] = {
         ],
         "bullets": ["Repairs after leaks and water damage", "Damaged drywall and ceiling rebuilding", "Insulation and wall-cavity restoration", "Flooring, trim and baseboard repair", "Residential and commercial restoration", "Primer, paint and final finish work"],
         "gallery": [
-            ("salon-moisture-investigation.jpg", "Moisture meter documenting an affected trim area in an anonymous London salon", "Moisture investigation"),
-            ("salon-wall-ceiling-rebuild.jpg", "Wall and ceiling surfaces being rebuilt in an anonymous London salon", "Wall and ceiling rebuilding"),
-            ("salon-restored-wall.jpg", "Completed wall repair in an anonymous London salon", "Completed wall restoration"),
+            ("salon-moisture-investigation.jpg", "Moisture meter documenting an affected trim area in a London salon", "Moisture investigation"),
+            ("salon-wall-ceiling-rebuild.jpg", "Wall and ceiling surfaces being rebuilt in a London salon", "Wall and ceiling rebuilding"),
+            ("salon-restored-wall.jpg", "Completed wall repair in a London salon", "Completed wall restoration"),
             ("salon-after-1.jpg", "Broader view of the salon interior after repair work", "Salon interior after repairs"),
         ],
         "faq": [
@@ -265,7 +265,7 @@ SERVICES: dict[str, dict] = {
         "title": "Commercial Maintenance London ON | Hekman Home Services",
         "description": "Commercial maintenance and repairs in London, Ontario, including salon, fitness, retail, office-kitchen, drywall, lighting and repair work.",
         "hero": "salon-restored-wall.jpg",
-        "hero_alt": "Completed wall and ceiling restoration in an anonymous London salon",
+        "hero_alt": "Completed wall and ceiling restoration in a London salon",
         "position": "50% 56%",
         "lead": "Responsive repair and improvement work for salons, fitness facilities, offices, retail, rentals and managed properties.",
         "intro": "Commercial spaces need repairs completed with a clear scope, awareness of customers and staff, and respect for day-to-day operations. Hekman Home Services can address one urgent repair, a tenant improvement or a grouped maintenance list across drywall, ceilings, pot lights, plumbing fixtures, painting, doors, trim, kitchenettes and other compatible work.",
@@ -276,7 +276,7 @@ SERVICES: dict[str, dict] = {
         ],
         "bullets": ["Commercial drywall and water-damage repairs", "Pot lights and ceiling finish work", "Salon, retail, office-kitchen and fitness-space improvements", "Plumbing fixtures, doors, trim and painting", "Grouped maintenance lists", "Rental and managed-property repairs"],
         "gallery": [
-            ("salon-restored-wall.jpg", "Completed wall and ceiling restoration in an anonymous London salon", "Salon commercial restoration"),
+            ("salon-restored-wall.jpg", "Completed wall and ceiling restoration in a London salon", "Salon commercial restoration"),
             ("project-045.jpg", "Original box-style fluorescent fixtures in a London fitness facility", "Before: older light fixtures"),
             ("project-049.jpg", "Hekman Home Services team replacing commercial lighting from scaffolding and ladders", "During: lighting replacement"),
             ("project-048.jpg", "Fitness facility illuminated by the completed LED lighting upgrade", "After: LED lighting"),
@@ -307,7 +307,7 @@ SERVICES: dict[str, dict] = {
         ],
         "bullets": ["Interior door and hardware repairs", "Baseboards, casing and trim", "Drywall and ceiling patching", "Painting and touch-ups", "Bathroom and kitchen plumbing fixtures", "Grouped handyman and maintenance lists"],
         "gallery": [
-            ("westmount-porch-after-day.jpg", "Finished anonymous Westmount porch and entry in daylight", "Westmount porch and entry"),
+            ("westmount-porch-after-day.jpg", "Finished Westmount porch and entry in daylight", "Westmount porch and entry"),
             ("medway-floor-door-transition.jpg", "Completed Medway door, flooring and transition detail", "Door and flooring finish"),
             ("project-032.jpg", "Drywall patching and compound on an interior wall", "Drywall patching"),
             ("project-140.jpg", "Interior closet shelving and hanging rod being installed", "Closet storage installation"),
@@ -411,14 +411,14 @@ SERVICE_CARD_VARIANTS: dict[str, list[tuple[str, str]]] = {
     ],
     "decks-exterior": [
         ("project-103.jpg", "Completed elevated wood deck at a residential property"),
-        ("project-104.jpg", "Completed row of renewed rear decks at an anonymous multi-unit property"),
+        ("project-104.jpg", "Completed row of renewed rear decks at a Medway condo property"),
         ("fence-after-1.jpg", "Completed long-run wood privacy fence"),
         ("fence-post-auger-installation.jpg", "Powered auger preparing a fence-post hole"),
         ("project-101.jpg", "Deck framing and exterior support structure"),
-        ("project-100.jpg", "Completed deck and guard structure at an anonymous multi-unit property"),
+        ("project-100.jpg", "Completed deck and guard structure at a Medway condo property"),
     ],
     "water-damage": [
-        ("salon-restored-wall.jpg", "Completed wall repair in an anonymous London salon"),
+        ("salon-restored-wall.jpg", "Completed wall repair in a London salon"),
         ("blackfriars-investigation.jpg", "Blackfriars ceiling opened during leak investigation"),
         ("salon-moisture-investigation.jpg", "Moisture investigation at an affected salon trim area"),
         ("salon-wall-ceiling-rebuild.jpg", "Salon wall and ceiling surfaces being rebuilt"),
@@ -426,9 +426,9 @@ SERVICE_CARD_VARIANTS: dict[str, list[tuple[str, str]]] = {
     "commercial": [
         ("project-048.jpg", "Commercial fitness space after an LED lighting upgrade"),
         ("kitchenette-after-wide.jpg", "Completed staff kitchen in a London commercial property"),
-        ("salon-restored-wall.jpg", "Completed wall and ceiling restoration in an anonymous London salon"),
+        ("salon-restored-wall.jpg", "Completed wall and ceiling restoration in a London salon"),
         ("project-049.jpg", "Commercial lighting replacement in progress from scaffolding and ladders"),
-        ("salon-wall-ceiling-rebuild.jpg", "Anonymous London salon wall and ceiling repair in progress"),
+        ("salon-wall-ceiling-rebuild.jpg", "London salon wall and ceiling repair in progress"),
     ],
     "structural-layout": [
         ("westmount-transformation-blue-wall-flooring.jpg", "Completed Westmount living-space phase after layout, lighting and flooring work"),

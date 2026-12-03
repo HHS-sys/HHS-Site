@@ -31,15 +31,15 @@ def llms_text(BASE_URL, PHONE_DISPLAY, EMAIL, SERVICES, service_url, INSTAGRAM, 
     - Medway flooring and storage transformation: {BASE_URL}/projects/medway-flooring-storage/
       Carpet was removed in three rooms. New plank flooring, relocated and new closets, doors, casing and baseboards improved storage and flow. Surfaces were left seamlessly primed for the homeowner's final paint.
     - Westmount porch and entry revitalization: {BASE_URL}/projects/westmount-porch-entry/
-      A completed exterior project for an anonymous repeat Westmount customer and neighbour, including porch and entry work, refreshed exterior lines and lighting.
+      A completed exterior project for a returning Westmount customer and neighbour, including porch and entry work, refreshed exterior lines and lighting.
     - Phased Westmount home transformation, ongoing: {BASE_URL}/projects/westmount-1970s-transformation/
       An ongoing project completed around the clients' timing and budget. The confirmed scope includes layout changes, kitchen work, one powder-room renovation, flooring, pot lights, storage, doors, trim and finishing. The kitchen is not complete; a white 2-inch by 10-inch herringbone backsplash to the ceiling is planned.
     - Hilltop whole-home transformation: {BASE_URL}/projects/hilltop-home-transformation/
-    - Anonymous London salon moisture investigation and interior restoration: {BASE_URL}/projects/commercial-salon-repair/
+    - London salon moisture investigation and interior restoration: {BASE_URL}/projects/commercial-salon-repair/
       Moisture at the trim was documented before affected wall material was removed. The connected wall and ceiling surfaces were rebuilt and finished, returning the working salon to a bright client-ready result.
     - Pond Mills connected home repairs and flooring: {BASE_URL}/projects/pond-mills-home-repairs/
       When the home had not sold, the homeowner asked Hekman Home Services to take a closer look. The documented interior sequence follows old-floor removal, preparation, plank installation and completed rooms. The confirmed exterior scope included removing a problem weeping pipe, localized grading and downspout work; those exterior items are described but not presented as a photographed sequence.
-    - Anonymous London-area multi-unit deck renewal: {BASE_URL}/projects/multi-unit-deck-renewal/
+    - Medway condo deck rebuild: {BASE_URL}/projects/multi-unit-deck-renewal/
       Weathered connected rear decks were documented before coordinated construction work. Open construction, board fitting and completed deck and guard surfaces are shown without naming the property.
     - Office kitchen renewal, before through completion: {BASE_URL}/projects/kitchen-renewal/
     - Popcorn ceiling transformation: {BASE_URL}/projects/popcorn-ceiling-transformation/
