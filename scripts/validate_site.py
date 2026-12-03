@@ -481,7 +481,7 @@ def check() -> list[str]:
         "new double closet",
         "medway-floor-door-transition.jpg",
         "I absolutely love their work",
-        "Verified Google review · Anonymous Medway homeowner",
+        "Verified Google review · Medway homeowner",
     ):
         if required not in medway_page:
             errors.append(f"Medway project page is missing required detail: {required}")
@@ -533,7 +533,7 @@ def check() -> list[str]:
         "pest-control specialist",
         "appropriate licensed electrical trade",
         "blended drywall",
-        "Anonymous Westmount homeowner",
+        "Westmount homeowner",
         "Love! Thank you so much!",
         "You guys deserve it!",
         "bathroom-glass-block-transformation.mp4",
@@ -614,7 +614,7 @@ def check() -> list[str]:
         "pond-mills-basement-floor-after.jpg",
         "pond-mills-flooring-finished-tour.mp4",
         "VERY easy to work with, excellent customer service, very responsive, met our needs 100%.",
-        "Verified Google review · Anonymous Pond Mills homeowner",
+        "Verified Google review · Pond Mills homeowner",
     ):
         if required.lower() not in pond_mills_page.lower():
             errors.append(f"Pond Mills project page is missing required detail: {required}")
@@ -634,7 +634,7 @@ def check() -> list[str]:
         "project-104.jpg",
         "multi-unit-deck-completed-row.jpg",
         "multi-unit-deck-repair-sequence.mp4",
-        "anonymous multi-unit property",
+        "Medway · completed condo deck rebuild",
     ):
         if required.lower() not in deck_page.lower():
             errors.append(f"Multi-unit deck page is missing required detail: {required}")
