@@ -907,6 +907,20 @@ def service_page(slug: str) -> str:
     )
     spotlight = project_spotlight(slug)
     showcase = bathroom_showcase() if slug == "bathrooms" else commercial_showcase() if slug == "commercial" else ""
+    condo_section = """
+      <section class="section section-paper" id="condo-property-managers" aria-labelledby="condo-property-managers-title">
+        <div class="wrap">
+          <div class="section-heading reveal">
+            <h2 id="condo-property-managers-title">For Condo Boards &amp; Property Managers</h2>
+            <p>Replacing decks and railings while residents are still at home takes a bit more planning. We work with property managers to decide which units to tackle first, how residents will get in and out, and what they need to know before work starts. You deal directly with us, Steph and Rene.</p>
+          </div>
+          <div class="section-actions reveal">
+            <a class="button button-dark" href="/contact/#quote">Discuss Your Property</a>
+            <a class="text-link dark-link" href="/projects/multi-unit-deck-renewal/">See the Medway condo deck rebuild <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    """ if slug == "commercial" else ""
     motion_section = ""
     if slug == "drywall-ceiling-repair":
         motion_section = f"""
@@ -927,7 +941,7 @@ def service_page(slug: str) -> str:
     <main id="main">
       <section class="section section-paper"><div class="wrap service-intro"><div class="reveal"><p class="eyebrow">{planning_eyebrow}</p><h2>{planning_title}</h2><p>{item['intro']}</p><a class="text-link dark-link" href="/contact/#quote">Discuss your project <span aria-hidden="true">↗</span></a></div><ul class="scope-list reveal">{bullets}</ul></div></section>
       <section class="section section-charcoal"><div class="wrap">{section_heading("What the work can include", scope_title, scope_text)}<div class="proof-grid">{scope}</div></div></section>
-      {showcase}
+      {condo_section}{showcase}
       {gallery_section}{motion_section}
       {spotlight}
       <section class="section section-paper"><div class="wrap faq-layout"><div class="reveal"><p class="eyebrow">Common questions</p><h2>Helpful before the walkthrough.</h2><p>The final scope depends on your property, materials and existing conditions.</p></div><div class="faq-list">{faqs}</div></div></section>
